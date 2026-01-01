@@ -1,0 +1,13 @@
+{
+  "ru.DmN.cmd.args.ArgumentsParser.noCommand":           "Команда отсутствует",
+  "ru.DmN.cmd.args.ArgumentsParser.notCommand":          "'§sb§{command}§sr' не является командой",
+  "ru.DmN.cmd.args.ArgumentsParser.notFoundedCommand":   "Команда '§sb§{command}§sr' не найдена",
+  "ru.DmN.cmd.args.ArgumentsParser.notFoundedVariant":   "Неопознанный вариант '§sb§{variant}§sr' аргумента '§sb§{argument}§sr'",
+  "ru.DmN.cmd.args.ArgumentsParser.formattingError":     "Ошибка форматирования аргумента '§sb§{argument}§sr'",
+  "ru.DmN.cmd.args.ArgumentsParser.requiredArguments":   "Не указаны обязательные аргументы: §sb§{arguments}",
+  "ru.DmN.cmd.args.Command.splitNotAllowed":             "Разделение в синтаксисе коротких команд не допускается",
+  "ru.DmN.cmd.args.Command.invalidName":                 "Неверное имя команды '§sb§{name}§sr'",
+  "ru.DmN.cmd.args.CommandArgument.invalidName":         "Неверное имя аргумента '§sb§{name}§sr'",
+  "ru.DmN.cmd.args.CommandArgument.noVariants":          "Не указаны варианты аргумента",
+  "ru.DmN.cmd.args.CommandArgument.invalidParsing":      "Вызван неверный метод парсинга"
+}
