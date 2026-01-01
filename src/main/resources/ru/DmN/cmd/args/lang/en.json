@@ -1,0 +1,13 @@
+{
+  "ru.DmN.cmd.args.ArgumentsParser.noCommand":         "No command",
+  "ru.DmN.cmd.args.ArgumentsParser.notCommand":        "'§sb§{command}§sr' is not a command",
+  "ru.DmN.cmd.args.ArgumentsParser.notFoundedCommand": "Command '§sb§{command}§sr' not found",
+  "ru.DmN.cmd.args.ArgumentsParser.notFoundedVariant": "Unrecognized variant '§sb§{variant}§sr' of argument '§sb§{argument}§sr'",
+  "ru.DmN.cmd.args.ArgumentsParser.formattingError":   "Argument formatting error '§sb§{argument}§sr'",
+  "ru.DmN.cmd.args.ArgumentsParser.requiredArguments": "Missing required arguments: §sb§{arguments}",
+  "ru.DmN.cmd.args.Command.splitNotAllowed":           "Split syntax not allowed for short commands",
+  "ru.DmN.cmd.args.Command.invalidName":               "Invalid command name '§sb§{name}§sr'",
+  "ru.DmN.cmd.args.CommandArgument.invalidName":       "Invalid argument name '§sb§{name}§sr'",
+  "ru.DmN.cmd.args.CommandArgument.noVariants":        "No argument variants specified",
+  "ru.DmN.cmd.args.CommandArgument.invalidParsing":    "Invoked invalid parse method"
+}
